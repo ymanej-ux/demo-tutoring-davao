@@ -1,0 +1,14 @@
+[
+  { "name": "Reading & Phonics", "description": "Kinder to Grade 2. Letter sounds, blending, and reading with confidence.", "price": 3500, "category": "elementary", "available": true },
+  { "name": "Math Foundations", "description": "Grades 1 to 6. Number sense, word problems, fractions.", "price": 3800, "category": "elementary", "available": true },
+  { "name": "English & Writing", "description": "Grades 3 to 6. Grammar, vocabulary and short essays.", "price": 3800, "category": "elementary", "available": true },
+  { "name": "Filipino & Araling Panlipunan", "description": "Grades 1 to 6. Homework help and reviews.", "price": 3500, "category": "elementary", "available": true },
+
+  { "name": "Math (Algebra & Geometry)", "description": "Grades 7 to 10.", "price": 4500, "category": "highschool", "available": true },
+  { "name": "Science", "description": "Grades 7 to 10. Biology, chemistry and physics basics.", "price": 4500, "category": "highschool", "available": true },
+  { "name": "Entrance Exam Review", "description": "8-week package for science high school and college entrance tests.", "price": 7500, "category": "highschool", "available": false },
+
+  { "name": "Free Assessment", "description": "30 minutes, reading and math.", "price": 0, "category": "extras", "available": true },
+  { "name": "One-on-One Session", "description": "Per hour, any subject.", "price": 400, "category": "extras", "available": true },
+  { "name": "Homework Help (drop-in)", "description": "Per hour, Grades 1 to 6.", "price": 250, "category": "extras", "available": true }
+]

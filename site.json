@@ -1,0 +1,103 @@
+{
+  "business": {
+    "name": "Talino Learning Hub",
+    "shortName": "Talino",
+    "kicker": "Davao City · Grades K to 10",
+    "heroText": "Small classes, patient teachers, and real progress you can see in your child's report card. Reading, Math, Science and English.",
+    "heroButton": "See programs & fees",
+    "pageTitle": "Talino Learning Hub | Tutorial Center for Kids in Davao City",
+    "metaDescription": "Talino Learning Hub in Davao City: reading, math, science and English tutorials for Grades K to 10. Free assessment for every new student.",
+    "location": "Davao City",
+    "language": "en",
+    "heroImage": {
+      "src": "https://images.unsplash.com/photo-1589206946274-929e4da3996b?auto=format&fit=crop&w=1600&q=70",
+      "position": "center 30%",
+      "credit": { "name": "Ronald Felton", "profile": "https://unsplash.com/@ronfel?utm_source=demo_site&utm_medium=referral", "source": "Unsplash", "sourceUrl": "https://unsplash.com/photos/6c86TCPmNRQ?utm_source=demo_site&utm_medium=referral" }
+    }
+  },
+
+  "contact": {
+    "phone": "+63 900 000 0000",
+    "phoneIsPlaceholder": true,
+    "email": "",
+    "messengerUsername": "talinolearninghub.demo"
+  },
+
+  "address": {
+    "navLabel": "Visit us",
+    "title": "Visit Us",
+    "lines": ["2nd Floor, Sample Building, Placeholder Street", "Davao City 8000"],
+    "mapsQuery": "Davao City",
+    "isPlaceholder": true,
+    "note": "Parents are welcome to sit in on the first class. We send a short progress note home every month."
+  },
+
+  "hours": {
+    "navLabel": "Schedule",
+    "title": "Class Schedule",
+    "rows": [
+      { "days": "Monday – Friday", "time": "1:00 PM – 7:00 PM" },
+      { "days": "Saturday", "time": "8:00 AM – 5:00 PM" },
+      { "days": "Sunday", "time": "Closed" }
+    ],
+    "note": "After-school sessions are 1 to 2 hours. We'll find a time that fits your child's school schedule."
+  },
+
+  "social": {
+    "facebook": "",
+    "instagram": "",
+    "tiktok": ""
+  },
+
+  "style": { "radius": "16px" },
+
+  "colors": {
+    "primary": "#1d4ed8",
+    "primaryDark": "#1e3a8a",
+    "accent": "#fbbf24",
+    "background": "#f8fbff",
+    "backgroundAlt": "#e8f0fe",
+    "text": "#0f172a",
+    "textSoft": "#475569"
+  },
+
+  "fonts": {
+    "body": "\"Nunito\", system-ui, sans-serif",
+    "heading": "\"Fredoka\", \"Nunito\", system-ui, sans-serif",
+    "googleFontsUrl": "https://fonts.googleapis.com/css2?family=Fredoka:wght@500;600&family=Nunito:wght@400;700&display=swap"
+  },
+
+  "menu": {
+    "navLabel": "Programs",
+    "title": "Programs & Fees",
+    "intro": "Monthly fees are for 2 sessions a week in small groups of up to 5 students. One-on-one sessions are also available.",
+    "groups": [
+      { "title": "Kinder & Elementary", "category": "elementary", "column": 1 },
+      { "title": "High School", "category": "highschool", "column": 2 },
+      { "title": "Extras", "category": "extras", "column": 2 }
+    ],
+    "highlightTitle": "Free assessment:",
+    "highlight": "every new student gets a 30-minute reading and math check, so we know exactly where to start.",
+    "currency": "₱",
+    "freeLabel": "Free",
+    "soldOutLabel": "Class full"
+  },
+
+  "gallery": {
+    "title": "Learning that feels good",
+    "images": [
+      { "src": "https://images.unsplash.com/photo-1544776193-352d25ca82cd?auto=format&fit=crop&w=800&h=600&q=70", "alt": "A teacher helping a young girl with her schoolwork",
+        "credit": { "name": "Jerry Wang", "profile": "https://unsplash.com/@jerry_318?utm_source=demo_site&utm_medium=referral", "source": "Unsplash", "sourceUrl": "https://unsplash.com/photos/KV9F7Ypl2N0?utm_source=demo_site&utm_medium=referral" } },
+      { "src": "https://images.unsplash.com/photo-1560785496-3c9d27877182?auto=format&fit=crop&w=800&h=600&q=70", "alt": "A boy concentrating as he writes in his notebook",
+        "credit": { "name": "Annie Spratt", "profile": "https://unsplash.com/@anniespratt?utm_source=demo_site&utm_medium=referral", "source": "Unsplash", "sourceUrl": "https://unsplash.com/photos/ORDz1m1-q0I?utm_source=demo_site&utm_medium=referral" } },
+      { "src": "https://images.unsplash.com/photo-1587323655395-b1c77a12c89a?auto=format&fit=crop&w=800&h=600&q=70", "alt": "An adult and a child coloring together at a table",
+        "credit": { "name": "Gabe Pierce", "profile": "https://unsplash.com/@gaberce?utm_source=demo_site&utm_medium=referral", "source": "Unsplash", "sourceUrl": "https://unsplash.com/photos/mLqWFEtlIEs?utm_source=demo_site&utm_medium=referral" } },
+      { "src": "https://images.unsplash.com/photo-1529390079861-591de354faf5?auto=format&fit=crop&w=800&h=600&q=70", "alt": "Two children writing on paper side by side",
+        "credit": { "name": "Santi Vedrí", "profile": "https://unsplash.com/@santivedri?utm_source=demo_site&utm_medium=referral", "source": "Unsplash", "sourceUrl": "https://unsplash.com/photos/O5EMzfdxedg?utm_source=demo_site&utm_medium=referral" } }
+    ]
+  },
+
+  "footer": {
+    "note": "Demo website: Talino Learning Hub is a sample business."
+  }
+}
